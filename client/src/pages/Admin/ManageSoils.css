@@ -1,0 +1,826 @@
+
+.manage-soils-page {
+  min-height: 100vh;
+  padding: 32px;
+  background: #f5f8f6;
+  color: #243b30;
+}
+
+/* HEADER */
+.ms-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+
+.ms-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  color: #84918a;
+  font-size: 13px;
+}
+
+.ms-breadcrumb a {
+  color: #278052;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.ms-breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.ms-header h2 {
+  margin: 0;
+  color: #1d392b;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.ms-header p {
+  margin: 7px 0 0;
+  color: #84918a;
+  font-size: 14px;
+}
+
+.ms-header-actions,
+.ms-admin-profile {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.ms-admin-profile {
+  padding-right: 18px;
+  border-right: 1px solid #e2e9e4;
+}
+
+.ms-admin-avatar {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: #e4f2e9;
+  color: #23764b;
+  font-size: 20px;
+}
+
+.ms-admin-profile strong,
+.ms-admin-profile span {
+  display: block;
+}
+
+.ms-admin-profile strong {
+  color: #294333;
+  font-size: 13px;
+}
+
+.ms-admin-profile span {
+  margin-top: 3px;
+  color: #89958d;
+  font-size: 11px;
+}
+
+.ms-add-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 19px;
+  border: none;
+  border-radius: 10px;
+  background: #23764b;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  box-shadow: 0 5px 14px rgba(35, 118, 75, 0.16);
+  transition: 0.2s ease;
+}
+
+.ms-add-btn:hover {
+  background: #195e3b;
+  transform: translateY(-2px);
+}
+
+/* STATISTICS */
+.ms-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 27px;
+}
+
+.ms-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 125px;
+  padding: 22px;
+  border: 1px solid #edf1ed;
+  border-radius: 15px;
+  background: #fff;
+  box-shadow: 0 4px 18px rgba(32, 66, 45, 0.035);
+}
+
+.ms-stat-icon {
+  width: 51px;
+  height: 51px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  font-size: 22px;
+}
+
+.ms-stat-icon.total {
+  background: #e5f3e9;
+  color: #26804d;
+}
+
+.ms-stat-icon.types {
+  background: #e9efff;
+  color: #526fbe;
+}
+
+.ms-stat-icon.ph {
+  background: #fff2df;
+  color: #c18532;
+}
+
+.ms-stat-icon.drainage {
+  background: #e3f4f4;
+  color: #258b8c;
+}
+
+.ms-stat-card span {
+  color: #7c8980;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.ms-stat-card h3 {
+  margin: 5px 0;
+  color: #1f3b2c;
+  font-size: 27px;
+  font-weight: 800;
+}
+
+.ms-stat-card small {
+  color: #a0aaa3;
+  font-size: 10px;
+}
+
+/* TABLE SECTION */
+.ms-table-section {
+  overflow: hidden;
+  padding: 25px;
+  border: 1px solid #edf1ed;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 4px 20px rgba(32, 66, 45, 0.035);
+}
+
+.ms-table-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.ms-table-heading h4 {
+  margin: 0;
+  color: #244331;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.ms-table-heading p {
+  margin: 5px 0 0;
+  color: #929d95;
+  font-size: 12px;
+}
+
+.ms-heading-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ms-record-count {
+  padding: 8px 13px;
+  border-radius: 30px;
+  background: #eaf5ed;
+  color: #277449;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.ms-refresh-btn {
+  width: 38px;
+  height: 38px;
+  border: 1px solid #e4ebe5;
+  border-radius: 10px;
+  background: #fff;
+  color: #39734e;
+  font-size: 17px;
+  transition: 0.2s;
+}
+
+.ms-refresh-btn:hover:not(:disabled) {
+  background: #eaf5ed;
+}
+
+.ms-refresh-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* FILTERS */
+.ms-filters {
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) 190px 180px;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.ms-search {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.ms-search > i {
+  position: absolute;
+  left: 15px;
+  color: #91a096;
+}
+
+.ms-search input,
+.ms-filter-select {
+  width: 100%;
+  height: 45px;
+  padding: 0 14px;
+  border: 1px solid #e5ebe6;
+  border-radius: 9px;
+  outline: none;
+  background: #fff;
+  color: #42584a;
+  font-size: 12px;
+}
+
+.ms-search input {
+  padding-left: 42px;
+  padding-right: 38px;
+}
+
+.ms-search input:focus,
+.ms-filter-select:focus {
+  border-color: #62a77b;
+  box-shadow: 0 0 0 3px rgba(48, 139, 82, 0.08);
+}
+
+.ms-search button {
+  position: absolute;
+  right: 10px;
+  border: none;
+  background: transparent;
+  color: #8a978e;
+}
+
+/* TABLE */
+.ms-table {
+  min-width: 950px;
+  margin: 0;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.ms-table thead th {
+  padding: 15px 13px;
+  border-bottom: 1px solid #e9eee9;
+  background: #f8faf8;
+  color: #829087;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+  white-space: nowrap;
+}
+
+.ms-table tbody td {
+  padding: 15px 13px;
+  border-bottom: 1px solid #f0f3f0;
+  color: #56675c;
+  font-size: 12px;
+  vertical-align: middle;
+}
+
+.ms-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.ms-table tbody tr:hover {
+  background: #fbfdfb;
+}
+
+.ms-soil-info {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 150px;
+}
+
+.ms-soil-image,
+.ms-soil-placeholder {
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.ms-soil-placeholder {
+  display: grid;
+  place-items: center;
+  background: #eaf3ec;
+  color: #46845b;
+  font-size: 19px;
+}
+
+.ms-soil-info strong,
+.ms-soil-info small {
+  display: block;
+}
+
+.ms-soil-info strong {
+  color: #2c4535;
+  font-size: 12px;
+}
+
+.ms-soil-info small {
+  margin-top: 4px;
+  color: #a0aaa3;
+  font-size: 10px;
+}
+
+.ms-type-badge {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  background: #edf5ef;
+  color: #34764c;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.ms-drainage-badge {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.ms-drainage-badge.good {
+  background: #e8f5ec;
+  color: #27804b;
+}
+
+.ms-drainage-badge.moderate {
+  background: #fff4e3;
+  color: #b27a2c;
+}
+
+.ms-drainage-badge.poor {
+  background: #fcebed;
+  color: #b84d5b;
+}
+
+.ms-crops-text {
+  display: block;
+  max-width: 175px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ms-actions {
+  display: flex;
+  justify-content: center;
+  gap: 7px;
+}
+
+.ms-action-btn {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: #f5f8f5;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.ms-action-btn.view {
+  color: #3875a7;
+  background: #edf4fa;
+}
+
+.ms-action-btn.edit {
+  color: #b37b29;
+  background: #fff6e8;
+}
+
+.ms-action-btn.delete {
+  color: #c34e59;
+  background: #fff0f1;
+}
+
+.ms-action-btn:hover {
+  transform: translateY(-2px);
+  filter: brightness(0.96);
+}
+
+/* EMPTY STATE */
+.ms-empty-state {
+  display: flex;
+  min-height: 220px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.ms-empty-state > i {
+  margin-bottom: 13px;
+  color: #9ab8a2;
+  font-size: 38px;
+}
+
+.ms-empty-state h5 {
+  margin: 8px 0;
+  color: #35533e;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.ms-empty-state p {
+  margin-bottom: 15px;
+  color: #9aa59d;
+  font-size: 12px;
+}
+
+/* MODALS */
+.ms-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1050;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  overflow-y: auto;
+  background: rgba(19, 39, 27, 0.55);
+  backdrop-filter: blur(5px);
+}
+
+.ms-form-modal,
+.ms-details-modal,
+.ms-delete-modal {
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  border-radius: 17px;
+  background: #fff;
+  box-shadow: 0 20px 65px rgba(0, 0, 0, 0.18);
+}
+
+.ms-form-modal {
+  max-width: 760px;
+  padding: 30px;
+}
+
+.ms-details-modal {
+  max-width: 600px;
+  padding: 28px;
+}
+
+.ms-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 24px;
+}
+
+.ms-modal-header span {
+  color: #37815a;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.ms-modal-header h4 {
+  margin: 8px 0 5px;
+  color: #203c2c;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.ms-modal-header p {
+  margin: 0;
+  color: #929d95;
+  font-size: 12px;
+}
+
+.ms-modal-header > button {
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  border: none;
+  border-radius: 10px;
+  background: #f3f6f3;
+  color: #526257;
+}
+
+.ms-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.ms-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ms-full-width {
+  grid-column: 1 / -1;
+}
+
+.ms-form-group label {
+  color: #4d6153;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.ms-form-group input,
+.ms-form-group select,
+.ms-form-group textarea {
+  width: 100%;
+  padding: 12px 13px;
+  border: 1px solid #e1e8e2;
+  border-radius: 9px;
+  outline: none;
+  background: #fff;
+  color: #42564a;
+  font-size: 12px;
+}
+
+.ms-form-group input,
+.ms-form-group select {
+  min-height: 45px;
+}
+
+.ms-form-group textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+.ms-form-group input:focus,
+.ms-form-group select:focus,
+.ms-form-group textarea:focus {
+  border-color: #5ba477;
+  box-shadow: 0 0 0 3px rgba(48, 139, 82, 0.08);
+}
+
+.ms-form-group small {
+  color: #98a39b;
+  font-size: 10px;
+}
+
+.ms-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 11px;
+  margin-top: 25px;
+}
+
+.ms-cancel-btn,
+.ms-submit-btn,
+.ms-confirm-delete {
+  min-height: 43px;
+  padding: 0 18px;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.ms-cancel-btn {
+  border: 1px solid #e1e8e2;
+  background: #fff;
+  color: #617066;
+}
+
+.ms-submit-btn {
+  border: none;
+  background: #23764b;
+  color: #fff;
+}
+
+.ms-submit-btn:hover {
+  background: #195e3b;
+}
+
+.ms-cancel-btn:disabled,
+.ms-submit-btn:disabled,
+.ms-confirm-delete:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* DETAILS */
+.ms-details-image {
+  width: 100%;
+  max-height: 190px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.ms-detail-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.ms-detail-list > div {
+  padding: 13px;
+  border: 1px solid #edf1ed;
+  border-radius: 10px;
+  background: #fbfcfb;
+}
+
+.ms-detail-list span {
+  display: block;
+  margin-bottom: 6px;
+  color: #929d95;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.ms-detail-list strong {
+  color: #344d3b;
+  font-size: 12px;
+}
+
+.ms-detail-list .ms-description-row {
+  grid-column: 1 / -1;
+}
+
+.ms-description-row p {
+  margin: 0;
+  color: #53665a;
+  font-size: 12px;
+  line-height: 1.7;
+  white-space: pre-wrap;
+}
+
+.ms-details-close {
+  width: 100%;
+  margin-top: 20px;
+}
+
+/* DELETE MODAL */
+.ms-delete-modal {
+  max-width: 410px;
+  padding: 30px;
+  text-align: center;
+}
+
+.ms-delete-icon {
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 16px;
+  border-radius: 17px;
+  background: #fff0f1;
+  color: #c44c59;
+  font-size: 23px;
+}
+
+.ms-delete-modal h4 {
+  color: #2b4032;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.ms-delete-modal p {
+  margin: 10px 0 20px;
+  color: #839087;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.ms-confirm-delete {
+  border: none;
+  background: #c84d59;
+  color: #fff;
+}
+
+.ms-confirm-delete:hover {
+  background: #aa3541;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1100px) {
+  .ms-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .manage-soils-page {
+    padding: 20px 14px;
+  }
+
+  .ms-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .ms-header-actions {
+    width: 100%;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+
+  .ms-stats-grid {
+    gap: 12px;
+  }
+
+  .ms-stat-card {
+    min-height: 105px;
+    padding: 14px;
+    gap: 10px;
+  }
+
+  .ms-stat-icon {
+    width: 42px;
+    height: 42px;
+    font-size: 18px;
+  }
+
+  .ms-stat-card h3 {
+    font-size: 22px;
+  }
+
+  .ms-table-section {
+    padding: 17px 12px;
+  }
+
+  .ms-filters {
+    grid-template-columns: 1fr;
+  }
+
+  .ms-form-modal,
+  .ms-details-modal {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .ms-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ms-form-grid,
+  .ms-detail-list {
+    grid-template-columns: 1fr;
+  }
+
+  .ms-full-width,
+  .ms-detail-list .ms-description-row {
+    grid-column: auto;
+  }
+
+  .ms-admin-profile {
+    border-right: none;
+  }
+
+  .ms-form-actions {
+    flex-wrap: wrap;
+  }
+
+  .ms-form-actions button {
+    flex: 1;
+  }
+}

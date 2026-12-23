@@ -1,0 +1,15 @@
+.auth-loading {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  background: #f5f8f3;
+  color: #234b32;
+}
+
+.auth-loading p {
+  font-size: 15px;
+  font-weight: 500;
+}

@@ -1,0 +1,51 @@
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f1f8f2;
+  padding: 20px;
+}
+
+.connection-card {
+  background: white;
+  width: 100%;
+  max-width: 550px;
+  padding: 40px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.connection-card h1 {
+  color: #237a3b;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.connection-card p {
+  color: #666;
+}
+
+.status {
+  padding: 15px;
+  margin: 25px 0;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.status.success {
+  color: #146c2e;
+  background: #d9f5e0;
+}
+
+.status.error {
+  color: #b02a37;
+  background: #f8d7da;
+}
+
+.server-info {
+  line-height: 2;
+  font-size: 14px;
+}

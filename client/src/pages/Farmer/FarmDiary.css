@@ -1,0 +1,645 @@
+
+.farm-diary-page {
+  min-height: 100vh;
+  padding: 28px;
+  background: #f5f8f5;
+  color: #203729;
+}
+
+.farm-diary-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 26px;
+}
+
+.farm-diary-eyebrow {
+  color: #27834b;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.farm-diary-header h1 {
+  margin: 7px 0;
+  color: #183c28;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.farm-diary-header p {
+  margin: 0;
+  color: #637368;
+  font-size: 14px;
+}
+
+.farm-diary-add-btn,
+.farm-diary-save-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 19px;
+  border: none;
+  border-radius: 10px;
+  background: #23834a;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 750;
+  transition: 0.2s ease;
+}
+
+.farm-diary-add-btn:hover,
+.farm-diary-save-btn:hover {
+  background: #176638;
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+.farm-diary-alert {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 16px;
+  margin-bottom: 18px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.farm-diary-alert button {
+  margin-left: auto;
+  border: none;
+  background: transparent;
+  color: inherit;
+}
+
+.farm-diary-alert.success {
+  border: 1px solid #c6e7ce;
+  background: #e8f6eb;
+  color: #176638;
+}
+
+.farm-diary-alert.error {
+  border: 1px solid #f0cbc7;
+  background: #fff0ee;
+  color: #b52d24;
+}
+
+.farm-diary-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+  margin-bottom: 25px;
+}
+
+.farm-diary-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  min-width: 0;
+  padding: 21px;
+  border: 1px solid #e6eee7;
+  border-radius: 15px;
+  background: #fff;
+  box-shadow: 0 4px 16px rgba(27, 65, 39, 0.045);
+}
+
+.farm-diary-stat-icon {
+  display: grid;
+  width: 49px;
+  height: 49px;
+  flex-shrink: 0;
+  place-items: center;
+  border-radius: 13px;
+  font-size: 21px;
+}
+
+.farm-diary-stat-icon.entries {
+  background: #e9f1ff;
+  color: #326fae;
+}
+
+.farm-diary-stat-icon.expenses {
+  background: #fff2dd;
+  color: #a56b12;
+}
+
+.farm-diary-stat-icon.activities {
+  background: #e7f5ea;
+  color: #23834a;
+}
+
+.farm-diary-stat-card span {
+  display: block;
+  color: #607064;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.farm-diary-stat-card h3 {
+  margin: 4px 0 2px;
+  color: #1e3c29;
+  font-size: 24px;
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+
+.farm-diary-stat-card small {
+  color: #879389;
+  font-size: 11px;
+}
+
+.farm-diary-form-card,
+.farm-diary-records {
+  margin-bottom: 25px;
+  padding: 25px;
+  border: 1px solid #e4ece5;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 5px 20px rgba(27, 65, 39, 0.045);
+}
+
+.farm-diary-form-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 23px;
+}
+
+.farm-diary-form-heading h2 {
+  margin: 5px 0 5px;
+  color: #1b3d29;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.farm-diary-form-heading p {
+  margin: 0;
+  color: #718075;
+  font-size: 13px;
+}
+
+.farm-diary-close-btn {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  place-items: center;
+  border: 1px solid #e0e9e1;
+  border-radius: 9px;
+  background: #f7faf7;
+  color: #526457;
+}
+
+.farm-diary-close-btn:hover {
+  background: #edf5ee;
+}
+
+.farm-diary-form-card .form-label {
+  margin-bottom: 7px;
+  color: #2d4033;
+  font-size: 13px;
+  font-weight: 750;
+}
+
+.farm-diary-form-card .form-control,
+.farm-diary-form-card .form-select {
+  min-height: 45px;
+  border: 1px solid #dce6dd;
+  border-radius: 9px;
+  background-color: #fff;
+  color: #263b2d;
+  font-size: 14px;
+}
+
+.farm-diary-form-card textarea.form-control {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.farm-diary-form-card .form-control:focus,
+.farm-diary-form-card .form-select:focus {
+  border-color: #55a76e;
+  box-shadow: 0 0 0 3px rgba(54, 151, 83, 0.12);
+}
+
+.farm-diary-field-hint {
+  display: block;
+  margin-top: 5px;
+  color: #77867a;
+  font-size: 11px;
+}
+
+.farm-diary-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 11px;
+  margin-top: 23px;
+}
+
+.farm-diary-cancel-btn {
+  padding: 10px 18px;
+  border: 1px solid #dce6dd;
+  border-radius: 9px;
+  background: #fff;
+  color: #415448;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.farm-diary-cancel-btn:hover {
+  background: #f2f6f2;
+}
+
+.farm-diary-records-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.farm-diary-records-heading h2 {
+  margin: 0 0 5px;
+  color: #1c3a28;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.farm-diary-records-heading p {
+  margin: 0;
+  color: #69796d;
+  font-size: 13px;
+}
+
+.farm-diary-record-count {
+  padding: 7px 12px;
+  border-radius: 20px;
+  background: #eaf5ed;
+  color: #237543;
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.farm-diary-filters {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr 1fr;
+  gap: 11px;
+  margin-bottom: 20px;
+}
+
+.farm-diary-search {
+  position: relative;
+}
+
+.farm-diary-search i {
+  position: absolute;
+  top: 50%;
+  left: 13px;
+  transform: translateY(-50%);
+  color: #728176;
+}
+
+.farm-diary-search input,
+.farm-diary-filters .form-select {
+  width: 100%;
+  height: 43px;
+  border: 1px solid #e0e8e1;
+  border-radius: 9px;
+  background: #fff;
+  color: #2b4031;
+  font-size: 13px;
+}
+
+.farm-diary-search input {
+  padding: 0 12px 0 37px;
+}
+
+.farm-diary-search input:focus,
+.farm-diary-filters .form-select:focus {
+  outline: none;
+  border-color: #55a76e;
+  box-shadow: 0 0 0 3px rgba(54, 151, 83, 0.1);
+}
+
+.farm-diary-entry-list {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.farm-diary-entry {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 19px;
+  border: 1px solid #e5ece6;
+  border-radius: 13px;
+  background: #fff;
+  transition: 0.2s ease;
+}
+
+.farm-diary-entry:hover {
+  border-color: #c8dfcc;
+  box-shadow: 0 4px 14px rgba(27, 65, 39, 0.05);
+}
+
+.farm-diary-entry-icon {
+  display: grid;
+  width: 45px;
+  height: 45px;
+  flex-shrink: 0;
+  place-items: center;
+  border-radius: 13px;
+  background: #eaf5ed;
+  color: #23834a;
+  font-size: 20px;
+}
+
+.farm-diary-entry-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.farm-diary-entry-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.farm-diary-activity-label {
+  display: inline-block;
+  margin-bottom: 4px;
+  color: #27834b;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+
+.farm-diary-entry-top h3 {
+  margin: 0;
+  color: #263d2d;
+  font-size: 16px;
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+
+.farm-diary-entry-date {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  color: #6d7a70;
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.farm-diary-crop-name {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 9px;
+  color: #617267;
+  font-size: 12px;
+}
+
+.farm-diary-crop-name i {
+  color: #27834b;
+}
+
+.farm-diary-crop-name strong {
+  color: #344d3b;
+}
+
+.farm-diary-entry-description {
+  margin: 10px 0;
+  color: #596b5e;
+  font-size: 13px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.farm-diary-entry-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 11px;
+}
+
+.farm-diary-entry-details span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #68776c;
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.farm-diary-entry-details i {
+  color: #43865a;
+}
+
+.farm-diary-notes {
+  margin-top: 13px;
+  padding: 10px 12px;
+  border-left: 3px solid #79b889;
+  border-radius: 5px;
+  background: #f5faf5;
+}
+
+.farm-diary-notes strong {
+  color: #35553d;
+  font-size: 11px;
+}
+
+.farm-diary-notes p {
+  margin: 5px 0 0;
+  color: #637368;
+  font-size: 12px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.farm-diary-entry-actions {
+  display: flex;
+  flex-shrink: 0;
+  gap: 7px;
+}
+
+.farm-diary-entry-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 34px;
+  padding: 7px 10px;
+  border: 1px solid #e1e9e2;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  transition: 0.2s ease;
+}
+
+.farm-diary-edit-btn {
+  color: #276ba5;
+}
+
+.farm-diary-edit-btn:hover {
+  background: #eef6ff;
+  border-color: #c9def3;
+}
+
+.farm-diary-delete-btn {
+  color: #bd3b32;
+}
+
+.farm-diary-delete-btn:hover {
+  background: #fff0ee;
+  border-color: #f0d1cd;
+}
+
+.farm-diary-entry-actions button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.farm-diary-empty {
+  padding: 55px 15px;
+  text-align: center;
+}
+
+.farm-diary-empty-icon {
+  display: grid;
+  width: 68px;
+  height: 68px;
+  place-items: center;
+  margin: 0 auto 15px;
+  border-radius: 20px;
+  background: #eaf5ed;
+  color: #258049;
+  font-size: 29px;
+}
+
+.farm-diary-empty h3 {
+  margin: 0 0 8px;
+  color: #23402d;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.farm-diary-empty p {
+  max-width: 430px;
+  margin: 0 auto 18px;
+  color: #6b796e;
+  font-size: 13px;
+}
+
+.farm-diary-loading {
+  display: flex;
+  min-height: 65vh;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  color: #337a4b;
+  font-weight: 650;
+}
+
+.farm-diary-loading p {
+  margin: 0;
+}
+
+@media (max-width: 1000px) {
+  .farm-diary-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .farm-diary-filters {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .farm-diary-search {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 768px) {
+  .farm-diary-page {
+    padding: 18px;
+  }
+
+  .farm-diary-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .farm-diary-header h1 {
+    font-size: 25px;
+  }
+
+  .farm-diary-entry {
+    flex-wrap: wrap;
+  }
+
+  .farm-diary-entry-content {
+    flex-basis: calc(100% - 65px);
+  }
+
+  .farm-diary-entry-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .farm-diary-entry-top {
+    flex-direction: column;
+  }
+
+  .farm-diary-form-card,
+  .farm-diary-records {
+    padding: 17px;
+  }
+}
+
+@media (max-width: 520px) {
+  .farm-diary-stats {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .farm-diary-stat-card {
+    padding: 15px;
+  }
+
+  .farm-diary-filters {
+    grid-template-columns: 1fr;
+  }
+
+  .farm-diary-search {
+    grid-column: auto;
+  }
+
+  .farm-diary-records-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .farm-diary-form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .farm-diary-form-actions button {
+    width: 100%;
+  }
+
+  .farm-diary-entry-details {
+    gap: 9px;
+  }
+}

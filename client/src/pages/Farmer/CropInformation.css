@@ -1,0 +1,831 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+/* ==============================
+   MAIN PAGE
+================================ */
+
+.crop-info-page {
+  min-height: 100vh;
+  padding: 32px;
+  background: #f5faf6;
+  color: #20392a;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.crop-info-page * {
+  box-sizing: border-box;
+}
+
+/* ==============================
+   HERO SECTION
+================================ */
+
+.crop-info-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  padding: 42px 45px;
+  margin-bottom: 30px;
+  border-radius: 22px;
+  background: linear-gradient(115deg, #075d3c, #138653 65%, #27a66c);
+  color: white;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(7, 93, 60, 0.15);
+}
+
+.crop-info-eyebrow {
+  color: #b8f4d2;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.crop-info-hero h1 {
+  margin: 13px 0 8px;
+  color: white;
+  font-family: 'Outfit', sans-serif;
+  font-size: 38px;
+  font-weight: 800;
+}
+
+.crop-info-hero p {
+  max-width: 650px;
+  margin: 0;
+  color: #e0f7e9;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.crop-info-hero-icon {
+  width: 110px;
+  height: 110px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.14);
+  color: #d6ffe6;
+  font-size: 55px;
+}
+
+/* ==============================
+   SEARCH AND FILTERS
+================================ */
+
+.crop-info-toolbar {
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) 210px 210px;
+  gap: 14px;
+  padding: 18px;
+  border: 1px solid #e3eee6;
+  border-radius: 17px;
+  background: white;
+  box-shadow: 0 5px 20px rgba(25, 75, 45, 0.04);
+}
+
+.crop-info-search {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 0 15px;
+  border: 1px solid #dce9df;
+  border-radius: 10px;
+  color: #168653;
+}
+
+.crop-info-search:focus-within {
+  border-color: #168653;
+  box-shadow: 0 0 0 3px rgba(22, 134, 83, 0.08);
+}
+
+.crop-info-search input {
+  width: 100%;
+  min-width: 0;
+  height: 48px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #20352a;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.crop-info-search input::placeholder {
+  color: #9aa99e;
+}
+
+.crop-info-search button {
+  border: none;
+  background: transparent;
+  color: #75877b;
+  cursor: pointer;
+}
+
+.crop-info-toolbar select {
+  width: 100%;
+  height: 50px;
+  padding: 0 12px;
+  border: 1px solid #dce9df;
+  border-radius: 10px;
+  outline: none;
+  background: white;
+  color: #344c3b;
+  font-family: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.crop-info-toolbar select:focus {
+  border-color: #168653;
+  box-shadow: 0 0 0 3px rgba(22, 134, 83, 0.08);
+}
+
+/* ==============================
+   SECTION HEADING
+================================ */
+
+.crop-info-count,
+.crop-admin-list-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin: 32px 0 18px;
+}
+
+.crop-info-count h3,
+.crop-admin-list-heading h3 {
+  margin: 0 0 5px;
+  color: #203d2c;
+  font-family: 'Outfit', sans-serif;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.crop-info-count p,
+.crop-admin-list-heading p {
+  margin: 0;
+  color: #718176;
+  font-size: 13px;
+}
+
+.crop-info-count > span,
+.crop-admin-list-heading > span {
+  padding: 9px 15px;
+  border-radius: 30px;
+  background: #e4f6e9;
+  color: #087343;
+  font-size: 12px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+/* ==============================
+   CROP CARDS
+================================ */
+
+.crop-info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.crop-info-card {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #e5eee7;
+  border-radius: 17px;
+  background: white;
+  box-shadow: 0 5px 18px rgba(25, 75, 45, 0.045);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.crop-info-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 13px 30px rgba(25, 75, 45, 0.11);
+}
+
+.crop-info-card-image {
+  position: relative;
+  height: 185px;
+  overflow: hidden;
+  background: #e4f3e8;
+}
+
+.crop-info-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.crop-info-card:hover .crop-info-card-image img {
+  transform: scale(1.05);
+}
+
+.crop-info-image-placeholder {
+  height: 100%;
+  display: grid;
+  place-items: center;
+  color: #168653;
+  font-size: 55px;
+}
+
+.crop-info-category {
+  position: absolute;
+  top: 13px;
+  left: 13px;
+  padding: 7px 12px;
+  border-radius: 30px;
+  background: white;
+  color: #087343;
+  font-size: 11px;
+  font-weight: 800;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.crop-info-card-body {
+  padding: 21px;
+}
+
+.crop-info-season {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #168653;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.crop-info-card-body h4 {
+  margin: 10px 0 2px;
+  color: #203d2c;
+  font-family: 'Outfit', sans-serif;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.crop-info-scientific {
+  margin: 0 0 10px;
+  color: #87958a;
+  font-size: 12px;
+  font-style: italic;
+}
+
+.crop-info-description {
+  display: -webkit-box;
+  min-height: 63px;
+  margin: 10px 0 17px;
+  overflow: hidden;
+  color: #68786c;
+  font-size: 13px;
+  line-height: 1.65;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+
+.crop-info-mini-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 13px 0;
+  border-top: 1px solid #edf2ee;
+  border-bottom: 1px solid #edf2ee;
+}
+
+.crop-info-mini-details span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #496453;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.crop-info-mini-details i {
+  color: #168653;
+  font-size: 14px;
+}
+
+.crop-info-view-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 16px;
+  padding: 12px 15px;
+  border: none;
+  border-radius: 9px;
+  background: #e8f7ed;
+  color: #087343;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.crop-info-view-btn:hover {
+  background: #087343;
+  color: white;
+}
+
+/* ==============================
+   LOADING AND EMPTY STATES
+================================ */
+
+.crop-info-state,
+.crop-info-empty {
+  padding: 55px 20px;
+  border: 1px dashed #c9dfcf;
+  border-radius: 17px;
+  background: white;
+  color: #6b7e70;
+  text-align: center;
+}
+
+.crop-info-state p {
+  margin-top: 13px;
+}
+
+.crop-info-empty > i {
+  color: #168653;
+  font-size: 43px;
+}
+
+.crop-info-empty h4 {
+  margin: 14px 0 7px;
+  color: #203d2c;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+}
+
+.crop-info-empty p {
+  color: #718176;
+  font-size: 13px;
+}
+
+/* ==============================
+   CROP DETAILS MODAL
+================================ */
+
+.crop-info-modal-backdrop {
+  position: fixed;
+  z-index: 1050;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(10, 31, 19, 0.65);
+  backdrop-filter: blur(5px);
+}
+
+.crop-info-detail-modal {
+  position: relative;
+  width: 100%;
+  max-width: 850px;
+  max-height: 90vh;
+  overflow-y: auto;
+  border-radius: 19px;
+  background: white;
+  box-shadow: 0 20px 70px rgba(0, 0, 0, 0.2);
+}
+
+.crop-info-modal-close {
+  position: absolute;
+  z-index: 2;
+  top: 15px;
+  right: 15px;
+  width: 38px;
+  height: 38px;
+  border: none;
+  border-radius: 50%;
+  background: white;
+  color: #173c29;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+  cursor: pointer;
+}
+
+.crop-info-modal-close:hover {
+  background: #e8f7ed;
+}
+
+.crop-info-detail-banner {
+  position: relative;
+  min-height: 190px;
+  display: flex;
+  align-items: flex-end;
+  padding: 30px;
+  overflow: hidden;
+  background: linear-gradient(120deg, #075d3c, #168653);
+  color: white;
+}
+
+.crop-info-detail-banner img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.22;
+}
+
+.crop-info-detail-banner > div {
+  position: relative;
+}
+
+.crop-info-detail-banner span {
+  display: inline-block;
+  padding: 6px 11px;
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.2);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.crop-info-detail-banner h2 {
+  margin: 10px 0 3px;
+  color: white;
+  font-family: 'Outfit', sans-serif;
+  font-size: 34px;
+  font-weight: 800;
+}
+
+.crop-info-detail-banner p {
+  margin: 0;
+  color: #d7f7e3;
+  font-style: italic;
+}
+
+.crop-info-detail-content {
+  padding: 27px 30px 32px;
+}
+
+.crop-info-detail-description {
+  color: #53685a;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.crop-info-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 22px 0;
+}
+
+.crop-info-detail-item {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 15px;
+  border: 1px solid #e4eee6;
+  border-radius: 11px;
+  background: #f8fcf9;
+}
+
+.crop-info-detail-item > i {
+  flex-shrink: 0;
+  color: #168653;
+  font-size: 22px;
+}
+
+.crop-info-detail-item small,
+.crop-info-detail-item strong {
+  display: block;
+}
+
+.crop-info-detail-item small {
+  margin-bottom: 4px;
+  color: #849287;
+  font-size: 11px;
+}
+
+.crop-info-detail-item strong {
+  color: #294b35;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.crop-info-text-section,
+.crop-info-tips {
+  padding: 17px 0;
+  border-top: 1px solid #eaf0eb;
+}
+
+.crop-info-text-section h4,
+.crop-info-tips h4 {
+  margin-bottom: 8px;
+  color: #087343;
+  font-family: 'Outfit', sans-serif;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.crop-info-text-section p,
+.crop-info-tips li {
+  color: #607365;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.crop-info-tips ul {
+  padding-left: 20px;
+  margin-bottom: 0;
+}
+
+/* ==============================
+   ADMIN FORM
+================================ */
+
+.crop-admin-form {
+  padding: 27px;
+  border: 1px solid #e3eee6;
+  border-radius: 17px;
+  background: white;
+  box-shadow: 0 5px 20px rgba(25, 75, 45, 0.04);
+}
+
+.crop-admin-form-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #eaf0eb;
+}
+
+.crop-admin-form-heading span {
+  color: #168653;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.crop-admin-form-heading h3 {
+  margin: 6px 0 0;
+  color: #203d2c;
+  font-family: 'Outfit', sans-serif;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.crop-admin-form-heading > i {
+  color: #168653;
+  font-size: 35px;
+}
+
+.crop-admin-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 19px;
+}
+
+.crop-admin-field {
+  min-width: 0;
+}
+
+.crop-admin-field.full-width {
+  grid-column: 1 / -1;
+}
+
+.crop-admin-field label {
+  display: block;
+  margin-bottom: 8px;
+  color: #344f3d;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.crop-admin-field input,
+.crop-admin-field select,
+.crop-admin-field textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #dce9df;
+  border-radius: 9px;
+  outline: none;
+  background: #fcfefc;
+  color: #263d2d;
+  font-family: inherit;
+  font-size: 13px;
+  transition: 0.2s;
+}
+
+.crop-admin-field input,
+.crop-admin-field select {
+  min-height: 47px;
+}
+
+.crop-admin-field textarea {
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.crop-admin-field input:focus,
+.crop-admin-field select:focus,
+.crop-admin-field textarea:focus {
+  border-color: #168653;
+  box-shadow: 0 0 0 3px rgba(22, 134, 83, 0.1);
+  background: white;
+}
+
+.crop-admin-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.crop-admin-submit,
+.crop-admin-cancel {
+  min-height: 47px;
+  padding: 0 20px;
+  border: none;
+  border-radius: 9px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.crop-admin-submit {
+  background: #087343;
+  color: white;
+}
+
+.crop-admin-submit:hover {
+  background: #075d3c;
+}
+
+.crop-admin-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.crop-admin-cancel {
+  border: 1px solid #dce9df;
+  background: white;
+  color: #496453;
+}
+
+/* ==============================
+   ADMIN TABLE
+================================ */
+
+.crop-admin-table-wrap {
+  overflow-x: auto;
+  border: 1px solid #e3eee6;
+  border-radius: 14px;
+  background: white;
+}
+
+.crop-admin-table {
+  min-width: 680px;
+  margin: 0;
+}
+
+.crop-admin-table thead th {
+  padding: 16px;
+  background: #eaf7ee;
+  color: #245638;
+  font-size: 12px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.crop-admin-table tbody td {
+  padding: 15px 16px;
+  color: #53685a;
+  font-size: 13px;
+}
+
+.crop-admin-table tbody tr:hover {
+  background: #f8fcf9;
+}
+
+.crop-admin-table td strong,
+.crop-admin-table td small {
+  display: block;
+}
+
+.crop-admin-table td strong {
+  color: #203d2c;
+  font-size: 14px;
+}
+
+.crop-admin-table td small {
+  margin-top: 3px;
+  color: #89958d;
+  font-size: 11px;
+}
+
+.crop-admin-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.crop-admin-actions button {
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 8px;
+  background: #e8f7ed;
+  color: #087343;
+  cursor: pointer;
+}
+
+.crop-admin-actions button.delete {
+  background: #fff0ee;
+  color: #d34d42;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 1000px) {
+  .crop-info-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .crop-info-toolbar {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .crop-info-search {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 650px) {
+  .crop-info-page {
+    padding: 15px;
+  }
+
+  .crop-info-hero {
+    padding: 27px 22px;
+  }
+
+  .crop-info-hero h1 {
+    font-size: 29px;
+  }
+
+  .crop-info-hero-icon {
+    display: none;
+  }
+
+  .crop-info-grid,
+  .crop-info-toolbar,
+  .crop-admin-form-grid,
+  .crop-info-detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .crop-info-search {
+    grid-column: auto;
+  }
+
+  .crop-admin-field.full-width {
+    grid-column: auto;
+  }
+
+  .crop-admin-form {
+    padding: 18px;
+  }
+
+  .crop-info-detail-content {
+    padding: 20px;
+  }
+
+  .crop-info-detail-banner {
+    min-height: 160px;
+    padding: 22px;
+  }
+
+  .crop-info-detail-banner h2 {
+    font-size: 28px;
+  }
+
+  .crop-info-count,
+  .crop-admin-list-heading {
+    align-items: flex-start;
+  }
+
+  .crop-info-count h3,
+  .crop-admin-list-heading h3 {
+    font-size: 21px;
+  }
+
+  .crop-admin-form-actions {
+    flex-direction: column;
+  }
+
+  .crop-admin-submit,
+  .crop-admin-cancel {
+    width: 100%;
+  }
+}

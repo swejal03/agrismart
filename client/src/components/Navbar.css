@@ -1,0 +1,302 @@
+
+/* ================= NAVBAR ================= */
+
+.agri-navbar {
+  background: #ffffff;
+  min-height: 82px;
+  border-bottom: 1px solid #e9eee9;
+  box-shadow: 0 3px 15px rgba(20, 55, 35, 0.05);
+  z-index: 1050;
+}
+
+.agri-navbar .container {
+  max-width: 1400px;
+}
+
+/* ================= LOGO ================= */
+
+.agri-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #173d29 !important;
+  font-size: 27px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.logo-icon {
+  width: 43px;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eaf5ed;
+  color: #27834c;
+  border-radius: 12px;
+  font-size: 25px;
+}
+
+.logo-highlight {
+  color: #27834c;
+}
+
+/* ================= NAV LINKS ================= */
+
+.agri-navbar .navbar-nav {
+  gap: 13px;
+}
+
+.agri-navbar .nav-link {
+  color: #45534a;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 12px 9px !important;
+  transition: 0.25s ease;
+}
+
+.agri-navbar .nav-link:hover,
+.agri-navbar .nav-link.active {
+  color: #27834c;
+}
+
+/* Dropdown toggle button */
+.agri-navbar .agri-service-toggle {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+/* ================= SERVICES MEGA MENU ================= */
+
+.agri-mega-parent {
+  position: static;
+}
+
+.agri-navbar .agri-mega-menu {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 760px;
+  max-width: calc(100vw - 40px);
+  margin-top: 0;
+  padding: 25px;
+  border: 1px solid #e5ece6;
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 15px 40px rgba(20, 55, 35, 0.13);
+  z-index: 1100;
+}
+
+/* Bootstrap adds .show when opened */
+.agri-navbar .agri-mega-menu.show {
+  display: block;
+}
+
+/* Three equal columns */
+.mega-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  width: 100%;
+}
+
+.mega-column {
+  min-width: 0;
+}
+
+.mega-heading {
+  color: #27834c;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin: 0 0 15px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e8eee9;
+}
+
+/* Individual service links */
+.agri-navbar .mega-link {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  width: 100%;
+  padding: 12px 10px;
+  margin-bottom: 7px;
+  color: #173d29;
+  text-decoration: none;
+  border-radius: 9px;
+  transition: all 0.25s ease;
+}
+
+.agri-navbar .mega-link:hover {
+  background: #f0f7f1;
+  transform: translateY(-2px);
+}
+
+.mega-link > i {
+  flex-shrink: 0;
+  font-size: 23px;
+  color: #27834c;
+  margin-top: 2px;
+}
+
+.mega-link span {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.mega-link strong {
+  color: #173d29;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.mega-link small {
+  color: #78847b;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* ================= RESOURCES MENU ================= */
+
+.agri-small-menu {
+  min-width: 210px;
+  padding: 9px;
+  border: 1px solid #e8eee9;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(20, 55, 35, 0.10);
+}
+
+.agri-small-menu .dropdown-item {
+  padding: 10px 12px;
+  border-radius: 7px;
+  color: #45534a;
+  font-size: 14px;
+}
+
+.agri-small-menu .dropdown-item:hover {
+  color: #27834c;
+  background: #f0f7f1;
+}
+
+/* ================= AUTH BUTTONS ================= */
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  white-space: nowrap;
+}
+
+.nav-login {
+  color: #245b39;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.nav-login:hover {
+  color: #27834c;
+}
+
+.agri-register-btn {
+  background: #267a45;
+  color: #ffffff;
+  padding: 12px 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  transition: 0.25s ease;
+}
+
+.agri-register-btn:hover {
+  background: #185b32;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* ================= TABLET ================= */
+
+@media (max-width: 1199px) {
+  .agri-navbar .navbar-collapse {
+    padding: 15px 0 20px;
+  }
+
+  .agri-navbar .navbar-nav {
+    align-items: stretch !important;
+    gap: 3px;
+  }
+
+  .agri-navbar .nav-link {
+    padding: 10px 5px !important;
+    width: 100%;
+    text-align: left;
+  }
+
+  .agri-navbar .agri-mega-menu {
+    position: static;
+    transform: none;
+    width: 100%;
+    max-width: 100%;
+    margin: 5px 0 12px;
+    box-shadow: none;
+  }
+
+  .navbar-actions {
+    padding-top: 15px;
+    margin-top: 12px;
+    border-top: 1px solid #e9eee9;
+  }
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 767px) {
+  .agri-navbar {
+    min-height: 72px;
+  }
+
+  .agri-logo {
+    font-size: 23px;
+  }
+
+  .logo-icon {
+    width: 39px;
+    height: 39px;
+    font-size: 22px;
+  }
+
+  .mega-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+  .agri-navbar .agri-mega-menu {
+    padding: 15px;
+  }
+
+  .navbar-actions {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 420px) {
+  .mega-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .navbar-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .agri-register-btn {
+    text-align: center;
+  }
+}
