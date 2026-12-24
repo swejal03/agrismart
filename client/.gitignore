@@ -1,3 +1,4 @@
-MONGO_URI=mongodb+srv://swejalkamble0304_db_user:<DZDOUejD0KpexJk>@cluster0.prj3b51.mongodb.net/
-
-JWT_SECRET=your_existing_secret
+node_modules/
+.env
+.env.*
+dist/
