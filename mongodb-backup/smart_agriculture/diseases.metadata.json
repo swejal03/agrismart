@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"}],"uuid":"e4d43f5337e84b7c9563f3e1eb7a6061","collectionName":"diseases","type":"collection"}

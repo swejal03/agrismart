@@ -1,32 +1,3 @@
-# Dependencies
-node_modules/
-client/node_modules/
-server/node_modules/
+MONGO_URI=mongodb+srv://swejalkamble0304_db_user:<DZDOUejD0KpexJk>@cluster0.prj3b51.mongodb.net/
 
-# Environment variables and secrets
-.env
-.env.*
-!.env.example
-
-# Build files
-client/dist/
-server/dist/
-build/
-
-# Logs
-*.log
-npm-debug.log*
-yarn-debug.log*
-
-# Operating system
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# Editor
-.vscode/
-.idea/
-
-# Temporary files
-*.tmp
-*.temp
+JWT_SECRET=your_existing_secret
